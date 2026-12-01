@@ -1,0 +1,6 @@
+{
+  "original": {"workspace": "0lauk0", "yolo": "playing-cards-muou8", "detr": "playing-cards-muou8", "version": 10},
+  "lite": {"workspace": "deep-learning-for-image-and-video-processing", "yolo": "pcc1.0-yolov8", "detr": "pcc1.0-detr", "version": 1},
+  "medium": {"workspace": "deep-learning-for-image-and-video-processing", "yolo": "pcc2.0-yolov8", "detr": "pcc2.0-detr", "version": 1},
+  "high": {"workspace": "deep-learning-for-image-and-video-processing", "yolo": "pcc3.0-yolov8", "detr": "pcc3.0-detr", "version": 1}
+}

@@ -1,0 +1,9 @@
+model,augmentation,reported_map_50_95,reported_ap50,reported_ar,status
+YOLOv8,original,0.3476,0.5769,0.563,reported; not reproduced
+YOLOv8,lite,0.4717,0.7953,0.7062,reported; not reproduced
+YOLOv8,medium,0.4175,0.7078,0.6569,reported; not reproduced
+YOLOv8,high,0.4026,0.6845,0.6369,reported; not reproduced
+DETR,original,0.44,0.417,0.489,reported; DETR AP labels unverified
+DETR,lite,0.679,0.44,0.774,reported; DETR AP labels unverified
+DETR,medium,0.661,0.315,0.768,reported; DETR AP labels unverified
+DETR,high,0.645,0.164,0.76,reported; DETR AP labels unverified
